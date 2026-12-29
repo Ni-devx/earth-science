@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>地学独学ログ | Earth Science Self-Study</title>
+  <style>
+    :root {
+      --bg-color: #f9fafb;
+      --card-bg: #ffffff;
+      --text-color: #1f2937;
+      --sub-text: #6b7280;
+      --accent-color: #1e4d6b;
+      --border-color: #e5e7eb;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      line-height: 1.75;
+      margin: 0;
+      padding: 0;
+    }
+
+    .container {
+      max-width: 740px;
+      margin: 0 auto;
+      padding: 2rem 1.25rem;
+    }
+
+    header {
+      border-bottom: 2px solid var(--accent-color);
+      padding-bottom: 1.5rem;
+      margin-bottom: 2rem;
+    }
+
+    header h1 {
+      margin: 0 0 0.5rem 0;
+      font-size: 1.8rem;
+      color: var(--accent-color);
+    }
+
+    header p {
+      margin: 0;
+      color: var(--sub-text);
+      font-size: 0.95rem;
+    }
+
+    /* プロジェクト概要・目次ボックス */
+    .box {
+      background-color: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 2rem;
+    }
+
+    .box h2 {
+      font-size: 1.1rem;
+      margin-top: 0;
+      margin-bottom: 0.75rem;
+      color: var(--accent-color);
+    }
+
+    .toc-list {
+      margin: 0;
+      padding-left: 1.2rem;
+    }
+
+    .toc-list li {
+      margin-bottom: 0.4rem;
+    }
+
+    a {
+      color: var(--accent-color);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    /* ブログ記事（学習ログ） */
+    article {
+      background-color: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      padding: 1.75rem;
+      margin-bottom: 2rem;
+    }
+
+    .post-meta {
+      font-size: 0.85rem;
+      color: var(--sub-text);
+      margin-bottom: 0.5rem;
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .tag {
+      background-color: #e0f2fe;
+      color: var(--accent-color);
+      padding: 0.15rem 0.6rem;
+      border-radius: 4px;
+      font-weight: 600;
+      font-size: 0.75rem;
+    }
+
+    article h2 {
+      margin-top: 0.25rem;
+      margin-bottom: 1rem;
+      font-size: 1.4rem;
+      border-bottom: 1px solid var(--border-color);
+      padding-bottom: 0.5rem;
+    }
+
+    article h3 {
+      font-size: 1.1rem;
+      margin-top: 1.5rem;
+      margin-bottom: 0.5rem;
+      color: #374151;
+    }
+
+    /* 画像（手書きノートや図解用） */
+    article img {
+      max-width: 100%;
+      height: auto;
+      border: 1px solid var(--border-color);
+      border-radius: 6px;
+      margin: 1rem 0;
+      display: block;
+    }
+
+    .caption {
+      font-size: 0.8rem;
+      color: var(--sub-text);
+      margin-top: -0.6rem;
+      margin-bottom: 1rem;
+    }
+
+    /* 引用・ポイント強調 */
+    blockquote {
+      background-color: #f3f4f6;
+      border-left: 4px solid var(--accent-color);
+      margin: 1rem 0;
+      padding: 0.75rem 1rem;
+      font-size: 0.95rem;
+    }
+
+    /* フッター */
+    footer {
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--sub-text);
+      margin-top: 3rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border-color);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <!-- ヘッダー -->
+    <header>
+      <h1>地学独学ノート & 学習法ガイド</h1>
+      <p>高校地学をゼロから独学して地学オリンピックを目指す記録（2026年9月〜12月）</p>
+    </header>
+
+    <!-- 概要（About） -->
+    <section class="box">
+      <h2>このサイトについて / About</h2>
+      <p>
+        開講している高校が少ない「地学」の独学方法と、日々の学習記録をまとめたオープンソースプロジェクトです。
+        化学・物理の既習知識を活かしつつ、未履修の地学をどう攻略していくかの試行錯誤を共有しています。
+      </p>
+      <ul style="margin-bottom: 0; font-size: 0.9rem;">
+        <li><strong>目標：</strong>日本地学オリンピックへの挑戦 / 効果的な独学メソッドの確立</li>
+        <li><strong>使用教材：</strong>（例：啓林館『地学』教科書、セミナー地学基礎＋地学 など）</li>
+      </ul>
+    </section>
+
+    <!-- 目次（記事を追加したらここにもリンクを足すと便利です） -->
+    <nav class="box">
+      <h2>記事一覧 / Logs</h2>
+      <ul class="toc-list">
+        <li><a href="#post-2">【学習ログ #1】固体地球とプレートテクトニクス（2026/09/15）</a></li>
+        <li><a href="#post-1">【学習法】地学を独学するためのロードマップと教材選び（2026/09/01）</a></li>
+      </ul>
+    </nav>
+
+    <!-- 記事エリア（新しい記事を上に追加していくのがおすすめです） -->
+    <main>
+
+      <!-- =========================================================
+           【記事追加用テンプレート】
+           新しい記事を書くときは、この下の <article> ～ </article> を
+           コピーして、ここに貼り付けて書き換えてください。
+      ========================================================== -->
+      <!--
+      <article id="post-3">
+        <div class="post-meta">
+          <time>2026-09-22</time>
+          <span class="tag">Weekly Log</span>
+        </div>
+        <h2>【学習ログ #2】タイトルをここに書く</h2>
+
+        <h3>1. 今週やったこと（範囲・教材）</h3>
+        <p>ここに学習した単元や解いた問題数を書きます。</p>
+
+        <h3>2. つまずいた点と攻略法（学習メソッド）</h3>
+        <p>暗記で苦戦したところや、物理・化学の知識がどう役に立ったかを書きます。</p>
+        <blockquote>
+          <strong>ポイント：</strong> ここに特に重要な気づきや公式の覚え方を書くと目立ちます。
+        </blockquote>
+
+        <h3>3. ノート・まとめ（Evidence）</h3>
+        <p>手書きノートの画像を貼る場合は以下のように書きます（画像を同じフォルダに置く場合）：</p>
+        <img src="note_week2.jpg" alt="手書きノートの写真">
+        <p class="caption">▲ 今週まとめたノート（画像ファイルがない場合はこの行ごと消してください）</p>
+
+        <h3>4. 現代社会・環境問題とのつながり / 次週の目標</h3>
+        <p>災害や気候変動などとの関連、来週の予定を書きます。</p>
+      </article>
+      -->
+
+
+      <!-- サンプル記事 2（週次学習ログのテンプレ実例） -->
+      <article id="post-2">
+        <div class="post-meta">
+          <time>2026-09-15</time>
+          <span class="tag">Weekly Log</span>
+        </div>
+        <h2>【学習ログ #1】固体地球とプレートテクトニクス</h2>
+
+        <h3>1. 今週やったこと</h3>
+        <p>
+          教科書の第1章「地球の形と大きさ」「地球内部の構造」「プレートの運動」を通読し、基礎問題集を2周した。
+        </p>
+
+        <h3>2. つまずいた点と攻略法（物理・化学とのリンク）</h3>
+        <p>
+          地震波（P波・S波）の伝わり方と走時曲線のグラフが最初は直感的に理解しづらかった。
+          しかし、<strong>物理で習った「波の屈折・反射」の知識</strong>をそのまま当てはめることで、マントルと外核の境界で波が曲がる理由が一気にクリアになった。
+        </p>
+        <blockquote>
+          <strong>独学のコツ：</strong> 地学は「暗記科目」と思われがちだが、物理（力学・波動）や化学（結晶構造・状態変化）の視点で「なぜそうなるか」を考えると記憶が定着しやすい。
+        </blockquote>
+
+        <h3>3. まとめノート・図解</h3>
+        <p>
+          自分の言葉で整理した手書きノートの写真（※画像をアップするまではこのブロックを消すか、手持ちの画像を `note1.jpg` などの名前で同じフォルダに入れてください）。
+        </p>
+        <!-- 画像を置くときは下のコメントを外す -->
+        <!-- <img src="note1.jpg" alt="地球内部構造のまとめノート"> -->
+
+        <h3>4. 次週の目標</h3>
+        <p>
+          火山と地震のメカニズムに進む。日本の地震防災や地熱発電といった持続可能性（Sustainability）の観点にも注目して調べたい。
+        </p>
+      </article>
+
+
+      <!-- サンプル記事 1（学習法まとめのテンプレ実例） -->
+      <article id="post-1">
+        <div class="post-meta">
+          <time>2026-09-01</time>
+          <span class="tag">Study Method</span>
+        </div>
+        <h2>【学習法】地学を独学するためのロードマップと教材選び</h2>
+
+        <h3>なぜこのページを作ったか</h3>
+        <p>
+          多くの高校では地学の授業が開講されておらず、ネット上にも「地学の効率的な独学法」の情報は物理や化学に比べて少ないのが現状です。
+          同じように地学を独学したい人や、科学オリンピックに興味がある人の助けになるよう、自分の勉強法をオープンに記録していきます。
+        </p>
+
+        <h3>独学の3ステップ（仮説）</h3>
+        <ol>
+          <li><strong>全体像をつかむ：</strong> まずは分厚い参考書ではなく、図や写真が多い「地学基礎」レベルの解説書を1週間で通読する。</li>
+          <li><strong>他科目とつなげる：</strong> 気象や天体は「物理」、鉱物や地球史は「化学」の知識と結びつけて理解する。</li>
+          <li><strong>アウトプットする：</strong> 白紙にメカニズム（例：海陸風の仕組み、星の進化）を図解して説明できるか試す。</li>
+        </ol>
+
+        <h3>最初に揃えたもの</h3>
+        <ul>
+          <li>教科書（または分かりやすい講義系参考書）</li>
+          <li>問題集（基礎〜標準レベル）</li>
+          <li>地学図録（ビジュアルで覚えるために必須）</li>
+        </ul>
+      </article>
+
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Earth Science Self-Study Project. Hosted on GitHub Pages.</p>
+    </footer>
+  </div>
+
+</body>
+</html>
